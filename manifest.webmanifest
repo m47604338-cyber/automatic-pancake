@@ -1,0 +1,20 @@
+{
+  "name": "عشق ابدی — دوستیابی واقعی",
+  "short_name": "عشق ابدی",
+  "description": "اپ دوستیابی فارسی برای پیدا کردن نیمهٔ گمشده",
+  "lang": "fa",
+  "dir": "rtl",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12061f",
+  "theme_color": "#12061f",
+  "categories": ["social", "lifestyle"],
+  "icons": [
+    { "src": "vibe_images/eshghe-abadi-app-icon_1797822503610_9acef71d.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" },
+    { "src": "vibe_images/eshghe-abadi-app-icon_1797822503610_9acef71d.png", "sizes": "1024x1024", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
